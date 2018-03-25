@@ -1,0 +1,1 @@
+This wiki contains definitions of file formats defining animations and sequencing thereof.
